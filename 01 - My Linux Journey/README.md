@@ -3,12 +3,10 @@
 
 # 🐧 Linux Journey
 
-Documenting my Linux learning journey through hands-on practice, exploring file management, permissions, process management, networking, shell scripting and system administration.
+Exploring Linux through hands-on practice, from essential commands and file management to networking, shell scripting.
 
 <br>
 
-[ Explore My Linux Documentation ](https://github.com/Yuvii2102/My-Devops-Cloud-Journey/tree/main/Linux)
-
-<br>
+[**Explore My Linux Documentation →**](https://github.com/Yuvii2102/My-Complete-Cloud-DevOps-Documentation/tree/main/01%20-%20My%20Linux%20Journey)
 
 </div>
