@@ -1,7 +1,7 @@
 
 <div align="center">
 
-#  Complete DevOps Projects
+#  My Complete DevOps Projects
 
 A collection of hands-on DevOps projects showcasing my practical experience with cloud infrastructure, automation, CI/CD pipelines, containerization and deployment.
 
