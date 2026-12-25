@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🔀 Git Commands Journey yy
+# 🔀 Git Commands Journey
 
 **Learn • Track • Collaborate**
 
