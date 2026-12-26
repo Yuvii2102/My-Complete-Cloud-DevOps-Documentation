@@ -1,5 +1,5 @@
 
-<div align="center"> completed
+<div align="center"> 
 
 # 🔀 Git Commands Journey
 
