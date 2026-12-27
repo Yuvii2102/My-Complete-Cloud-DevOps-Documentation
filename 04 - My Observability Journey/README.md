@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 📊 Observability Journey completed 
+# 📊 Observability Journey  
 
 **Monitor • Visualize • Analyze**
 
