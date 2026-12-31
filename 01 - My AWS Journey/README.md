@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ☁️ AWS Journey
+# ☁️ AWS Journey completed 
 
 **My Hands-on Cloud Learning Journey**
 
